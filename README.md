@@ -6,7 +6,7 @@ LOUKIL Rayene
 Exemple de gestion de données scientifiques avec Git et GitHub.
 
 ## Données
-Le fichier donnees.csv contient les températures de quatre villes :
+Le fichier donnees.csv contient les températures de 6 villes :
 - Annaba : 22
 - Alger : 25
 - Oran : 27
