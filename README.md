@@ -1,4 +1,6 @@
 # Projet scientifique
+## Auteur
+LOUKIL Rayene
 
 ## Description
 Exemple de gestion de données scientifiques avec Git et GitHub.
@@ -9,6 +11,8 @@ Le fichier donnees.csv contient les températures de quatre villes :
 - Alger : 25
 - Oran : 27
 - Constantine : 20
+- Blida : 23
+- Boumerdas : 26
 
 ## Outils utilisés
 - Python
